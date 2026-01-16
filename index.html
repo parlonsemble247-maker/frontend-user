@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plateforme d'investissement - UI/UX</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-icon">⦿</span>
+          <div>
+            <p class="brand-title">Aurora Invest</p>
+            <p class="brand-subtitle">Design system fintech</p>
+          </div>
+        </div>
+        <nav class="top-actions">
+          <button class="ghost-button">Documentation</button>
+          <button class="primary-button">Demander une démo</button>
+        </nav>
+      </header>
+
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Plateforme web d'investissement</p>
+          <h1>Design moderne pour interfaces investisseur &amp; administrateur.</h1>
+          <p class="hero-text">
+            Deux expériences distinctes, sécurisées et professionnelles, conçues
+            pour le suivi des performances, la gestion des portefeuilles et des
+            opérations sensibles.
+          </p>
+          <div class="hero-actions">
+            <button class="primary-button">Lancer l'expérience</button>
+            <button class="ghost-button">Voir la structure</button>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="hero-card-header">
+            <p>Score de confiance</p>
+            <span class="chip chip-success">98% sécurisé</span>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <p class="stat-label">Rendement YTD</p>
+              <p class="stat-value">+12,8%</p>
+            </div>
+            <div>
+              <p class="stat-label">Actifs sous gestion</p>
+              <p class="stat-value">€4,6M</p>
+            </div>
+          </div>
+          <div class="sparkline">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </section>
+
+      <main class="grid-layout">
+        <section class="panel">
+          <header class="panel-header">
+            <div>
+              <p class="eyebrow">Interface Utilisateur</p>
+              <h2>Dashboard Investisseur</h2>
+            </div>
+            <button class="primary-button">Investir</button>
+          </header>
+
+          <div class="screen-grid">
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Login sécurisé</h3>
+                <span class="chip">Desktop</span>
+              </div>
+              <div class="login-card">
+                <div class="avatar">AI</div>
+                <p>Connexion sécurisée</p>
+                <div class="input-mock"></div>
+                <div class="input-mock"></div>
+                <button class="primary-button full">Connexion</button>
+                <p class="text-link">Mot de passe oublié</p>
+              </div>
+            </article>
+
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Dashboard portefeuille</h3>
+                <span class="chip chip-success">+2,3% aujourd'hui</span>
+              </div>
+              <div class="dashboard-cards">
+                <div class="stat-card">
+                  <p>Solde portefeuille</p>
+                  <h4>€128 450</h4>
+                  <span class="chip chip-success">+8,4% YTD</span>
+                </div>
+                <div class="stat-card">
+                  <p>Rendement mensuel</p>
+                  <h4>€4 280</h4>
+                  <span class="chip">Stable</span>
+                </div>
+                <div class="chart-card">
+                  <p>Performance</p>
+                  <div class="chart-placeholder">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="list-card">
+                <h4>Investissements actifs</h4>
+                <ul>
+                  <li>
+                    <span>Fonds Energie Verte</span>
+                    <span class="chip chip-success">+6,1%</span>
+                  </li>
+                  <li>
+                    <span>Immobilier Europe</span>
+                    <span class="chip">+3,8%</span>
+                  </li>
+                  <li>
+                    <span>Tech Durable</span>
+                    <span class="chip chip-success">+9,4%</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Détails &amp; historique</h3>
+                <span class="chip">Desktop</span>
+              </div>
+              <div class="detail-grid">
+                <div class="detail-card">
+                  <h4>Historique des transactions</h4>
+                  <div class="timeline">
+                    <div>
+                      <span>+€2 000</span>
+                      <p>Investissement sécurisé • 12 sept.</p>
+                    </div>
+                    <div>
+                      <span>-€500</span>
+                      <p>Retrait programmé • 2 sept.</p>
+                    </div>
+                    <div>
+                      <span>+€1 200</span>
+                      <p>Revenus mensuels • 26 août</p>
+                    </div>
+                  </div>
+                </div>
+                <div class="detail-card">
+                  <h4>Paramètres &amp; sécurité</h4>
+                  <ul class="settings-list">
+                    <li>Authentification biométrique</li>
+                    <li>Alertes rendement</li>
+                    <li>Validation 2FA</li>
+                  </ul>
+                  <button class="ghost-button full">Mettre à jour</button>
+                </div>
+              </div>
+            </article>
+
+            <article class="screen mobile">
+              <div class="screen-header">
+                <h3>Version mobile</h3>
+                <span class="chip">Mobile</span>
+              </div>
+              <div class="mobile-frame">
+                <div class="mobile-top">
+                  <span>09:41</span>
+                  <span>5G ▪︎ 87%</span>
+                </div>
+                <div class="mobile-balance">
+                  <p>Solde total</p>
+                  <h4>€128 450</h4>
+                </div>
+                <div class="mobile-actions">
+                  <button class="primary-button full">Investir</button>
+                  <button class="ghost-button full">Historique</button>
+                </div>
+                <div class="mobile-card">
+                  <h5>Rendement</h5>
+                  <p>+2,3% aujourd'hui</p>
+                </div>
+                <div class="mobile-card">
+                  <h5>Investissements actifs</h5>
+                  <p>3 portefeuilles suivis</p>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="panel panel-admin">
+          <header class="panel-header">
+            <div>
+              <p class="eyebrow">Interface Administrateur</p>
+              <h2>Dashboard Admin</h2>
+            </div>
+            <button class="ghost-button">Créer un rapport</button>
+          </header>
+
+          <div class="screen-grid">
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Login administrateur</h3>
+                <span class="chip">Sécurisé</span>
+              </div>
+              <div class="login-card admin">
+                <div class="avatar">AD</div>
+                <p>Accès restreint</p>
+                <div class="input-mock"></div>
+                <div class="input-mock"></div>
+                <button class="primary-button full">Valider</button>
+                <p class="text-link">Accès temporaire</p>
+              </div>
+            </article>
+
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Statistiques globales</h3>
+                <span class="chip chip-warning">Alertes 3</span>
+              </div>
+              <div class="dashboard-cards admin">
+                <div class="stat-card">
+                  <p>Utilisateurs actifs</p>
+                  <h4>12 840</h4>
+                  <span class="chip chip-success">+5,1%</span>
+                </div>
+                <div class="stat-card">
+                  <p>Volume investi</p>
+                  <h4>€18,2M</h4>
+                  <span class="chip">Mensuel</span>
+                </div>
+                <div class="chart-card">
+                  <p>Flux &amp; paiements</p>
+                  <div class="chart-placeholder dark">
+                    <span></span><span></span><span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+              <div class="admin-list">
+                <h4>Gestion utilisateurs</h4>
+                <div class="pill-row">
+                  <span class="chip chip-success">Validé</span>
+                  <span class="chip">En attente</span>
+                  <span class="chip chip-danger">Suspension</span>
+                </div>
+                <table>
+                  <tr>
+                    <th>Nom</th>
+                    <th>Statut</th>
+                    <th>Validation</th>
+                  </tr>
+                  <tr>
+                    <td>Camille D.</td>
+                    <td>Actif</td>
+                    <td>✔︎</td>
+                  </tr>
+                  <tr>
+                    <td>Julien P.</td>
+                    <td>En attente</td>
+                    <td>⏳</td>
+                  </tr>
+                  <tr>
+                    <td>Sarah L.</td>
+                    <td>Suspension</td>
+                    <td>⚠︎</td>
+                  </tr>
+                </table>
+              </div>
+            </article>
+
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Rapports &amp; paramètres</h3>
+                <span class="chip">Analytics</span>
+              </div>
+              <div class="detail-grid">
+                <div class="detail-card">
+                  <h4>Rapports financiers</h4>
+                  <ul class="settings-list">
+                    <li>Performance par portefeuille</li>
+                    <li>Suivi des paiements</li>
+                    <li>Prévisions trimestrielles</li>
+                  </ul>
+                  <button class="primary-button full">Exporter PDF</button>
+                </div>
+                <div class="detail-card">
+                  <h4>Notifications &amp; alertes</h4>
+                  <div class="timeline">
+                    <div>
+                      <span>⚑ Alerte risque</span>
+                      <p>Portefeuille Durable - seuil dépassé</p>
+                    </div>
+                    <div>
+                      <span>🔔 Paiement reçu</span>
+                      <p>Transaction #88422 validée</p>
+                    </div>
+                    <div>
+                      <span>✅ Validation</span>
+                      <p>Nouvel utilisateur approuvé</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article class="screen">
+              <div class="screen-header">
+                <h3>Gestion des investissements</h3>
+                <span class="chip">Productivité</span>
+              </div>
+              <div class="list-card admin">
+                <h4>Flux de traitement</h4>
+                <ul>
+                  <li>
+                    <span>Investissements en revue</span>
+                    <span class="chip">48</span>
+                  </li>
+                  <li>
+                    <span>Demandes de paiement</span>
+                    <span class="chip chip-warning">12</span>
+                  </li>
+                  <li>
+                    <span>Comptes à valider</span>
+                    <span class="chip chip-success">8</span>
+                  </li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+  </body>
+</html>
